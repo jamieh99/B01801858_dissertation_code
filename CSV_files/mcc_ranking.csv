@@ -1,0 +1,17 @@
+"Model","MCC"
+"Optimised Multi-Layer Perceptron",0.925435366921438
+"Multi-Layer Perceptron",0.919948149261919
+"Optimised Support Vector Machine",0.918672051367473
+"Support Vector Machine",0.903752328767182
+"Optimised Gradient Boosting",0.870498341095821
+"Optimised Random Forest",0.837535463784192
+"Random Forest",0.8364989922623
+"Gradient Boosting",0.814524766436806
+"Optimised K-Nearest Neighbours",0.695224394025396
+"Optimised Decision Tree",0.692224046500167
+"Decision Tree",0.67112792309011
+"K-Nearest Neighbours",0.659174036921504
+"Naive Bayes",0.627312455779976
+"Optimised Naive Bayes",0.627312455779976
+"Logistic Regression",0.600406309670182
+"Optimised Logistic Regression",0.587639152127182

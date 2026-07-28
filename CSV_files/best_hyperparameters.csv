@@ -1,0 +1,9 @@
+Model,Hyperparameters tuned,Best parameters
+Logistic Regression,"C, solver","{'C': 0.01, 'solver': 'lbfgs'}"
+Naive Bayes,var_smoothing,{'var_smoothing': 1e-11}
+Decision Tree,"max_depth, min_samples_split, min_samples_leaf","{'max_depth': None, 'min_samples_leaf': 5, 'min_samples_split': 2}"
+Random Forest,"n_estimators, max_depth, min_samples_leaf","{'max_depth': 20, 'min_samples_leaf': 1, 'n_estimators': 300}"
+Gradient Boosting,"n_estimators, learning_rate, max_depth","{'learning_rate': 0.2, 'max_depth': 5, 'n_estimators': 200}"
+K-Nearest Neighbours,"n_neighbors, weights","{'n_neighbors': 9, 'weights': 'distance'}"
+Support Vector Machine,"kernel, C, gamma","{'estimator__C': 10, 'estimator__gamma': 'scale', 'estimator__kernel': 'rbf'}"
+Multi-Layer Perceptron,"hidden_layer_sizes, activation, alpha","{'activation': 'relu', 'alpha': 0.01, 'hidden_layer_sizes': (150,)}"

@@ -72,6 +72,28 @@ model_performance_table <- results %>%
 
 gtsave(model_performance_table, "model_performance_table.png")
 
+# This creates a summary table ranking results by model and its MCC score
+# arranged in descending order with the best model at the top.
+library(dplyr)
+
+mcc_ranking <- results %>%
+  arrange(desc(MCC)) %>%
+  select(Model, MCC)
+
+library(gt)
+
+mcc_table <- mcc_ranking %>%
+  gt() %>%
+  fmt_number(
+    columns = MCC,
+    decimals = 3
+  )
+
+write.csv(mcc_ranking, "mcc_ranking.csv", row.names = FALSE)
+
+gtsave(mcc_table, "mcc_ranking.png")
+
+
 library(ggplot2)
 
 # this removes the name 'Optimised' from the Model column in the results object
@@ -156,24 +178,6 @@ ggplot(heatmap_data,
   theme_minimal() +
   theme(plot.title = element_text(face = "bold", hjust = 0.5))
 
-# This creates a summary table ranking results by model and its MCC score
-# arranged in descending order with the best model at the top.
-library(dplyr)
-
-mcc_ranking <- results %>%
-  arrange(desc(MCC)) %>%
-  select(Model, MCC)
-
-library(gt)
-
-mcc_table <- mcc_ranking %>%
-  gt() %>%
-  fmt_number(
-    columns = MCC,
-    decimals = 3
-  )
-
-gtsave(mcc_table, "mcc_ranking.png")
 
 # This creates a horizontal bar chart using coord_flip to flip the x and y-axes,
 # showing each model and its MCC score. The reorder value is used to order the Model
